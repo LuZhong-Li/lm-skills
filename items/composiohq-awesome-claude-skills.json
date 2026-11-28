@@ -1,0 +1,22 @@
+{
+  "id": "composiohq-awesome-claude-skills",
+  "name": "ComposioHQ/awesome-claude-skills",
+  "version": "2026-09-18",
+  "summary": {
+    "zh": "社区最大合集，覆盖面最广",
+    "en": "社区最大合集，覆盖面最广"
+  },
+  "source": {
+    "type": "repo",
+    "owner": "ComposioHQ",
+    "name": "awesome-claude-skills",
+    "branch": "master",
+    "path": ""
+  },
+  "entry": "SKILL.md",
+  "fileCount": 864,
+  "tags": [
+    "community"
+  ],
+  "homepage": "https://github.com/ComposioHQ/awesome-claude-skills"
+}

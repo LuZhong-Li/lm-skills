@@ -1,0 +1,22 @@
+{
+  "id": "cexll-myclaude",
+  "name": "cexll/myclaude",
+  "version": "2026-05-04",
+  "summary": {
+    "zh": "中文工作流技能",
+    "en": "中文工作流技能"
+  },
+  "source": {
+    "type": "repo",
+    "owner": "cexll",
+    "name": "myclaude",
+    "branch": "master",
+    "path": ""
+  },
+  "entry": "SKILL.md",
+  "fileCount": 11,
+  "tags": [
+    "community"
+  ],
+  "homepage": "https://github.com/cexll/myclaude"
+}

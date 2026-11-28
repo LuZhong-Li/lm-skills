@@ -1,0 +1,22 @@
+{
+  "id": "coreyhaines31-marketingskills",
+  "name": "coreyhaines31/marketingskills",
+  "version": "2026-11-26",
+  "summary": {
+    "zh": "营销与增长",
+    "en": "营销与增长"
+  },
+  "source": {
+    "type": "repo",
+    "owner": "coreyhaines31",
+    "name": "marketingskills",
+    "branch": "main",
+    "path": ""
+  },
+  "entry": "SKILL.md",
+  "fileCount": 53,
+  "tags": [
+    "community"
+  ],
+  "homepage": "https://github.com/coreyhaines31/marketingskills"
+}

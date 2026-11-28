@@ -1,0 +1,22 @@
+{
+  "id": "obra-superpowers",
+  "name": "obra/superpowers",
+  "version": "2026-11-26",
+  "summary": {
+    "zh": "工程方法类技能，适合开发场景",
+    "en": "工程方法类技能，适合开发场景"
+  },
+  "source": {
+    "type": "repo",
+    "owner": "obra",
+    "name": "superpowers",
+    "branch": "main",
+    "path": ""
+  },
+  "entry": "SKILL.md",
+  "fileCount": 15,
+  "tags": [
+    "community"
+  ],
+  "homepage": "https://github.com/obra/superpowers"
+}

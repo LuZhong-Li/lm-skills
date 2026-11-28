@@ -1,0 +1,22 @@
+{
+  "id": "jimliu-baoyu-skills",
+  "name": "JimLiu/baoyu-skills",
+  "version": "2026-11-20",
+  "summary": {
+    "zh": "宝玉的中文写作与内容技能",
+    "en": "宝玉的中文写作与内容技能"
+  },
+  "source": {
+    "type": "repo",
+    "owner": "JimLiu",
+    "name": "baoyu-skills",
+    "branch": "main",
+    "path": ""
+  },
+  "entry": "SKILL.md",
+  "fileCount": 22,
+  "tags": [
+    "community"
+  ],
+  "homepage": "https://github.com/JimLiu/baoyu-skills"
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "kind": "skills",
+  "revision": "2026.11.28.1",
+  "commit": "",
+  "generated_at": "2026-11-27T21:14:20Z",
+  "min_app_version": "1.0.0",
+  "sig": null,
+  "items": [
+    {
+      "id": "anthropics-skills",
+      "name": "anthropics/skills",
+      "summary": {
+        "zh": "Anthropic 官方技能集",
+        "en": "Anthropic 官方技能集"
+      },
+      "version": "2026-11-16",
+      "path": "items/anthropics-skills.json",
+      "sha256": "8afc312833f1614bfba3874c65aa789979be0bebf88b7533a7d99051c6a1a747",
+      "payload": null,
+      "payload_sha256": null,
+      "size": 0,
+      "tags": [
+        "community"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "composiohq-awesome-claude-skills",
+      "name": "ComposioHQ/awesome-claude-skills",
+      "summary": {
+        "zh": "社区最大合集，覆盖面最广",
+        "en": "社区最大合集，覆盖面最广"
+      },
+      "version": "2026-09-18",
+      "path": "items/composiohq-awesome-claude-skills.json",
+      "sha256": "2e48221dd89cc1146425564f93b379873e2e724a99a8afaf8a7f90df67dabb75",
+      "payload": null,
+      "payload_sha256": null,
+      "size": 0,
+      "tags": [
+        "community"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "cexll-myclaude",
+      "name": "cexll/myclaude",
+      "summary": {
+        "zh": "中文工作流技能",
+        "en": "中文工作流技能"
+      },
+      "version": "2026-05-04",
+      "path": "items/cexll-myclaude.json",
+      "sha256": "430aab4b68cb1a019bc4705d344037ea2683deb7f33cd00cbf58b98bbb7e2b42",
+      "payload": null,
+      "payload_sha256": null,
+      "size": 0,
+      "tags": [
+        "community"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "jimliu-baoyu-skills",
+      "name": "JimLiu/baoyu-skills",
+      "summary": {
+        "zh": "宝玉的中文写作与内容技能",
+        "en": "宝玉的中文写作与内容技能"
+      },
+      "version": "2026-11-20",
+      "path": "items/jimliu-baoyu-skills.json",
+      "sha256": "1bf4410279c910a6ffac0bc1ae7ba4d92e82d4ae5ad5ca88ed51aea5e06d4668",
+      "payload": null,
+      "payload_sha256": null,
+      "size": 0,
+      "tags": [
+        "community"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "obra-superpowers",
+      "name": "obra/superpowers",
+      "summary": {
+        "zh": "工程方法类技能，适合开发场景",
+        "en": "工程方法类技能，适合开发场景"
+      },
+      "version": "2026-11-26",
+      "path": "items/obra-superpowers.json",
+      "sha256": "00dde733bfd43a979c5b32ebac3ba91edb2bfef19130cc3a05f51c6d9670d856",
+      "payload": null,
+      "payload_sha256": null,
+      "size": 0,
+      "tags": [
+        "community"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "coreyhaines31-marketingskills",
+      "name": "coreyhaines31/marketingskills",
+      "summary": {
+        "zh": "营销与增长",
+        "en": "营销与增长"
+      },
+      "version": "2026-11-26",
+      "path": "items/coreyhaines31-marketingskills.json",
+      "sha256": "794afe6d62d04642089784eccedbb1c9f9d65107dc63f226eb8f57da4ef21263",
+      "payload": null,
+      "payload_sha256": null,
+      "size": 0,
+      "tags": [
+        "community"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "imbad0202-academic-research-skills",
+      "name": "Imbad0202/academic-research-skills",
+      "summary": {
+        "zh": "论文写作与审稿",
+        "en": "论文写作与审稿"
+      },
+      "version": "2026-11-26",
+      "path": "items/imbad0202-academic-research-skills.json",
+      "sha256": "b93f9b4d4dd3145315567821836a1e7b2da76976dfe58bdfccbcf911bee5e28a",
+      "payload": null,
+      "payload_sha256": null,
+      "size": 0,
+      "tags": [
+        "community"
+      ],
+      "min_app_version": "1.0.0"
+    }
+  ]
+}

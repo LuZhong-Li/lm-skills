@@ -1,0 +1,22 @@
+{
+  "id": "anthropics-skills",
+  "name": "anthropics/skills",
+  "version": "2026-11-16",
+  "summary": {
+    "zh": "Anthropic 官方技能集",
+    "en": "Anthropic 官方技能集"
+  },
+  "source": {
+    "type": "repo",
+    "owner": "anthropics",
+    "name": "skills",
+    "branch": "main",
+    "path": ""
+  },
+  "entry": "SKILL.md",
+  "fileCount": 20,
+  "tags": [
+    "community"
+  ],
+  "homepage": "https://github.com/anthropics/skills"
+}
