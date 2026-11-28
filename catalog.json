@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "skills",
   "revision": "2026.11.28.1",
-  "commit": "",
+  "commit": "be24ab48fe67e13631633f15375477839fc6f98e",
   "generated_at": "2026-11-27T21:14:20Z",
   "min_app_version": "1.0.0",
   "sig": null,
